@@ -1,4 +1,6 @@
-# Vitra
+# SnapUltra
+
+从 4.0.0-rc4 起，Vitra 更名为 SnapUltra。原有用户可直接覆盖升级，无需卸载。为兼容旧版应用内更新，安装包沿用 Vitra 文件名。
 
 为 Android 打造的相机监看、传图和照片工作室。首批适配 Nikon Z 30 和 NIKKOR Z DX 16–50mm f/3.5–6.3 VR。
 
