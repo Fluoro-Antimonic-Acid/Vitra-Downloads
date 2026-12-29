@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "optics": [
+    {
+      "name": "NIKKOR Z DX 24mm f/1.7",
+      "range": "24 mm",
+      "aperture": "f/1.7",
+      "diameter": 70,
+      "length": 40,
+      "filter": 46,
+      "label": "DX 24/1.7"
+    },
+    {
+      "name": "NIKKOR Z 40mm f/2",
+      "range": "40 mm",
+      "aperture": "f/2",
+      "diameter": 70,
+      "length": 45.5,
+      "filter": 52,
+      "label": "Z 40/2"
+    }
+  ]
+}
